@@ -3,8 +3,9 @@ Bad Bot blocking and rate liming configuration outlined [here](https://community
 Doing siege tests using blcoked user agent HTTPtack
 
 with Cloudflare returns 520 http status code as Cloudflare would receive 444 status from Centmin Mod Nginx backend which is no response
+
 ```
- siege -vb -c1 -r5 -A "HTTrack" http://domain.com
+siege -vb -c1 -r5 -A "HTTrack" http://domain.com
 ** SIEGE 4.0.2
 ** Preparing 1 concurrent users for battle.
 The server is now under siege...
