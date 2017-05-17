@@ -1,1 +1,1 @@
-* [Centmin Mod Nginx bad bot rate limting & blocking configuration]()
+* [Centmin Mod Nginx bad bot rate limting & blocking configuration](/wiki/Bad-Bot-Rate-Limting-&-Blocking)
