@@ -1,0 +1,1 @@
+* [Centmin Mod Nginx bad bot rate limting & blocking configuration]()
